@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Rental cars</title>
+<link rel="stylesheet" href="CSS/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Belanosima:wght@400;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dokdo&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+    body{
+        font-family: 'Poppins';
+    }
+
+   
+</style>
+</head>
+<body>
+    <nav class="navbars">
+  <div class="nav-containers">
+    <a href="index.html" class="logo"><img src="Images/logo.png">FLEXI CARS</a>
+
+    
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+
+      <li class="dropdown">
+        <a href="#" id="carsMenu" class="dropdown-toggle">Cars</a>
+        <ul class="dropdown-menu">
+          <li>
+            <img src="Images/image 69.png" alt="Pickup Cars">
+            <a href="pickup.html">Pickup Cars</a>
+          </li>
+          <li>
+            <img src="images/image 36.png" alt="Van Cars">
+            <a href="van.html">Van Cars</a>
+          </li>
+          <li>
+            <img src="images/image 78.png" alt="Saloon Cars">
+            <a href="saloon.html">Saloon Cars</a>
+          </li>
+          <li>
+            <img src="images/image 57.png" alt="Off Road Cars">
+            <a href="offroad.html">Off Road Cars</a>
+          </li>
+          <li>
+            <img src="images/image 66.png" alt="Sports Cars">
+            <a href="sports.html">Sports Cars</a>
+          </li>
+        </ul>
+      </li>
+
+      <li><a href="pricing.html">Pricing</a></li>    
+        <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  
+  <div class="nav-icons">
+       <img src="Images/search.png">
+       <img src="Images/CART.png">
+       <img src="Images/acc.png">
+  </div></div>
+</nav>
+
+
+<div id="mahindraCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <h1 class="car-title">Mahindra</h1>
+      <img src="Images/image 7 1.png" class="car-img" alt="Car 1">
+      <div class="feature-cards">
+        <div class="feature-card">
+          <h5>Transmission<br>Manual</h5>
+          <p>Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Energy Mode<br>Petrol</h5>
+          <p>Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Seating Capacity<br>5 Adults</h5>
+          <p>Comfortably seats up to 5 passengers, perfect for families or small groups.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <h1 class="car-title">TATA</h1>
+      <img src="Images/image 6 2.png" class="car-img" alt="Car 2">
+      <div class="feature-cards">
+        <div class="feature-card">
+          <h5>Transmission<br>Manual</h5>
+          <p>Enjoy reliable gear control and better efficiency on every ride.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Energy Mode<br>Petrol</h5>
+          <p>Engine designed for quick acceleration and long-lasting durability.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Seating Capacity<br>5 Adults</h5>
+          <p>Enough space for your family with added comfort and legroom.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <h1 class="car-title">MG</h1>
+      <img src="Images/b6vno0b_1636739 1 1.png" class="car-img" alt="Car 3">
+      <div class="feature-cards">
+        <div class="feature-card">
+          <h5>Transmission<br>Manual</h5>
+          <p>Perfect for rugged roads and adventurous driving experiences.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Energy Mode<br>Petrol</h5>
+          <p>Delivers power efficiently with enhanced fuel consumption.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Seating Capacity<br>5 Adults</h5>
+          <p>Spacious and comfortable for both long trips and city drives.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="carousel-item">
+      <h1 class="car-title">skoda</h1>
+      <img src="Images/image 3 1.png" class="car-img" alt="Car 4">
+      <div class="feature-cards">
+        <div class="feature-card">
+          <h5>Transmission<br>Manual</h5>
+          <p>Control and precision at your fingertips with every gear shift.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Energy Mode<br>Petrol</h5>
+          <p>Experience smoother rides with excellent pickup speed.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Seating Capacity<br>5 Adults</h5>
+          <p>Designed to maximize space and ensure premium comfort.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 5 -->
+    <div class="carousel-item">
+      <h1 class="car-title">Maruti</h1>
+      <img src="IMAGES/image 3 1.png" class="car-img" alt="Car 5">
+      <div class="feature-cards">
+        <div class="feature-card">
+          <h5>Transmission<br>Manual</h5>
+          <p>Durable manual gearbox for long-lasting performance.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Energy Mode<br>Petrol</h5>
+          <p>Balanced for both power and fuel economy.</p>
+        </div>
+        <div class="feature-card">
+          <h5>Seating Capacity<br>5 Adults</h5>
+          <p>Great for family trips and comfortable for daily commuting.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-bs-target="#mahindraCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mahindraCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+
+<div class="search-section">
+    <div class="search-fields">
+        <div class="search-box"><i class="fa-solid fa-location-dot"></i> <span>Coimbatore, Tirupur</span></div>
+        <div class="search-box"><i class="fa-solid fa-location-dot"></i> <span>Coimbatore, Tirupur</span></div>
+        <div class="search-box"><i class="fa-solid fa-calendar-days"></i> <span>01, May, 2025 | 12:00PM</span></div>
+        <div class="search-box"><i class="fa-solid fa-calendar-days"></i> <span>05, May, 2025 | 11:00PM</span></div>
+    </div>
+    <button class="search-btn">Search</button>
+</div>
+
+<!-- Car Brand Section -->
+<div class="brand-section">
+    <h2><b>Explore Trusted Car Brands</b></h2>
+    <p>Rides you know, Brands you trust.</p>
+    <div class="brand-cards">
+        <a href="audi.html" class="card">
+            <img src="Images/q3-exterior-right-front-three-quarter-93480 1.png"   alt=" Audi Car" class="car-img">
+            <img src="Images/lo1.png" alt="Audi Logo" class="logo-img">
+        </a>
+        <a href="jeep.html" class="card">
+            <img src="Images/image 81.png" alt="Jeep Car" class="car-img">
+            <img src="Images/lo2.png" alt="Jeep Logo" class="logo-img">
+        </a>
+        <a href="mercedes.html" class="card">
+            <img src="Images/image 30.png" alt="Mercedes Car" class="car-img">
+            <img src="Images/lo7.png" alt="Mercedes Logo" class="logo-img">
+        </a>
+        <a href="hyundai.html" class="card">
+            <img src="Images/magnite-exterior-right-front-three-quarter-26 1.png" alt="Hyundai Car" class="car-img">
+            <img src="Images/lo8.png" alt="Hyundai Logo" class="logo-img">
+        </a>
+        <a href="landrover.html" class="card">
+            <img src="Images/land-rover-defender-right-front-three-quarter28 1.png" alt="Land Rover Car" class="car-img">
+            <img src="Images/lo9.png" alt="Land Rover Logo" class="logo-img">
+        </a>
+    </div>
+</div>
+
+<div class="brand-section">
+    <h2><b>Drive the Way you Want</b></h2>
+    <p>Your Ride ,Your Style</p>
+<div class="brand-cars">
+    <a href="audi.html" class="cards">
+            <img src="Images/q3-exterior-right-front-three-quarter-93480 1.png"   alt=" Audi Car" class="car-img">
+            <p>Saloon</p>
+        </a>
+        <a href="jeep.html" class="cards">
+            <img src="Images/image 81.png" alt="Jeep Car" class="car-img">
+           <p>SUV</p>
+        </a>
+        <a href="mercedes.html" class="cards">
+            <img src="Images/image 30.png" alt="Mercedes Car" class="car-img">
+           <p>Van</p>
+        </a>
+         <a href="mercedes.html" class="cards">
+            <img src="Images/image 30.png" alt="Mercedes Car" class="car-img">
+           <p>Pickup</p>
+        </a>
+         <a href="mercedes.html" class="cards">
+            <img src="Images/image 30.png" alt="Mercedes Car" class="car-img">
+           <p>Spots</p>
+        </a>
+         <a href="mercedes.html" class="cards">
+            <img src="Images/image 30.png" alt="Mercedes Car" class="car-img">
+           <p>Off-road</p>
+        </a>
+        <a href="hyundai.html" class="cards">
+            <img src="Images/magnite-exterior-right-front-three-quarter-26 1.png" alt="Hyundai Car" class="car-img">
+           <p>Hatchback</p>
+        </a>
+        <a href="landrover.html" class="cards">
+            <img src="Images/land-rover-defender-right-front-three-quarter28 1.png" alt="Land Rover Car" class="car-img">
+            <p>Roster</p>
+        </a>
+</div>
+</div>
+<div class="in-text">
+        <h2>Popular Cras ,Ready to Drive</h2>
+        <p>These cars in demand dont wait,Book today</p>
+    </div>
+  <div class="cc-container">
+    <!-- Left Content -->
+    <div class="left">
+      <h1>Audi Q7</h1>
+      <h2><span>Command Attention,</span> <b>Drive Prestige.</b></h2>
+      <p>
+        The Audi Q7 is where power meets elegance. With bold design, advanced technology, 
+        and the confidence of quattro all-wheel drive, it offers a driving experience 
+        that’s both luxurious and thrilling. Spacious, sophisticated, and unmistakably Audi—this is 
+        the SUV that redefines what it means to arrive.
+      </p>
+      <a href="#" class="c-btn">Explore</a>
+    </div>
+
+
+    <!-- Right Images -->
+    <div class="right">
+      <img src="Images/Frame 427319046.png" alt="Audi Front">
+      <img src="Images/Frame 427319072.png" alt="Audi Wheel">
+      <img src="Images/Frame 427319048.png" alt="Audi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Interior">
+    </div>
+  </div>
+
+
+    </div>
+
+
+    <div class="section">
+    <div class="images">
+      <img src="Images/Frame 427319065.png" alt="BMW Car">
+      <img src="Images/Frame 427319068.png" alt="BMW Logo">
+      <img src="Images/Frame 427319069.png" alt="BMW Wheel">
+    </div>
+
+    <div class="content">
+      <h2>BMW M2</h2>
+      <h3>Pure Power, Perfect Control.</h3>
+      <p>
+        The new BMW M2 is a compact powerhouse built for purists.
+        With a turbocharged inline-6 engine, rear-wheel drive, and
+        aggressive M styling, it delivers raw performance and precise
+        handling in every turn. From the track to the street, the M2
+        is engineered for those who crave the ultimate driving thrill—
+        without compromise.
+      </p>
+      <a href="#" class="btn">Explore</a>
+    </div>
+  </div>
+    <div class="cc-container">
+    <!-- Left Content -->
+    <div class="left">
+      <h1>Mini Cooper</h1>
+      <h2><span>Iconic Style,</span> <b>Electrifying spirit.</b></h2>
+      <p>
+        The 2025 Mini Cooper blens classic charm<br>
+        with cutting edge innovation.With its<br>
+        unmistakable design,agile handling and<br>
+        advanced cockprit,it's more than a car<br>
+        it's an attitude,whether you are zipping<br>
+        through the city streets or hitting the open<br>
+        roads ,the new mini delivers big impact.
+      </p>
+      <a href="car.html" class="c-btn">Explore</a>
+    </div>
+
+
+    <!-- Right Images -->
+    <div class="right">
+      <img src="Images/Frame 427319073.png"  height="400" alt="Audi Front">
+      <img src="Images/Frame 427319071.png" alt="Audi Wheel">
+      <img src="Images/Frame 427319070.png" alt="Audi                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        Interior">
+    </div>
+  </div>
+
+
+
+<div class="carlogos">
+    <img src="Images/lo1.png" alt="car">
+    <img src="Images/lo2.png" alt="car">
+     <img src="Images/lo3.png" alt="car">
+    <img src="Images/lo4.png" alt="car">
+     <img src="Images/lo5.png" alt="car">
+    <img src="Images/lo6.png" alt="car">
+     <img src="Images/lo7.png" alt="car">
+    <img src="Images/lo8.png" alt="car">
+     <img src="Images/lo9.png" alt="car">
+   
+
+</div>
+<div class="in-text">
+        <h2>What Our Customers Say</h2>
+        <p>Trusted by Drivers Everywhere</p>
+    </div>
+    <div class="body">
+  <div class="slider-container" style="overflow:hidden; width:80%;">
+    <div class="reviews" id="reviews">
+
+        
+      <div class="c-card">
+        <img src="Images/ec1.png" alt="Customer 3">
+        <div class="c-content">
+          <p>The service was smooth and quick. The car was well-maintained. Highly recommended!</p>
+          <p class="name">Kavya</p>
+          <p class="stars">⭐⭐⭐⭐⭐</p>
+        </div>
+      </div>
+      <div class="c-card">
+        <img src="Images/ec2.png" alt="Customer 1">
+        <div class="c-content">
+          <p>The MINI Cooper I rented was the perfect city car—fun to drive and easy to park. Great experience!</p>
+          <p class="name">Agalya</p>
+          <p class="stars">⭐⭐⭐⭐⭐</p>
+        </div>
+      </div>
+
+      <div class="c-card">
+        <img src="Images/ec3.png" alt="Customer 2">
+        <div class="c-content">
+          <p>Adorable wholesale toy shop with high quality toys. Very friendly staff. A must stop when in Bath.</p>
+          <p class="name">Muthu Ravi</p>
+          <p class="stars">⭐⭐⭐⭐</p>
+        </div>
+      </div>
+
+    </div>
+  </div></div>
+
+   <div id="body">
+  <div class="faq-container">
+    <div class="faq-header">
+      <h2>Frequently Asked Questions</h2>
+      <p>Everything You Need to Know Before You Hit the Road</p>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        What do I need to rent a car?
+        <span class="accordion-icon">⌄</span>
+      </button>
+      <div class="accordion-body">
+        <p>
+          You need a valid driver’s license, a government-issued ID, and a credit/debit card for payment. 
+          The minimum age is usually 21, depending on the car type. International renters may need extra documentation.
+        </p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        Can I rent a specific car model?
+        <span class="accordion-icon">⌄</span>
+      </button>
+      <div class="accordion-body">
+        <p>
+          While we cannot guarantee a specific model, we do allow you to choose a car category. 
+          You'll receive a car that matches your selected category or better.
+        </p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        Is insurance included in the rental price?
+        <span class="accordion-icon">⌄</span>
+      </button>
+      <div class="accordion-body">
+        <p>
+          Basic insurance is included, but you can upgrade to premium coverage for more protection 
+          against damage, theft, or liability.
+        </p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        Can I return the car at a different location?
+        <span class="accordion-icon">⌄</span>
+      </button>
+      <div class="accordion-body">
+        <p>
+          Yes, one-way rentals are available at an additional fee. Please check availability in advance.
+        </p>
+      </div>
+    </div>
+
+    <div class="accordion-item">
+      <button class="accordion-header">
+        What happens if I need to cancel my reservation?
+        <span class="accordion-icon">⌄</span>
+      </button>
+      <div class="accordion-body">
+        <p>
+          You can cancel for free up to 24 hours before pickup. After that, a small cancellation fee may apply.
+        </p>
+      </div>
+    </div>
+  </div></div>
+
+
+  <footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h4>Know</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">About Strada Luxe</a></li>
+                <li><a href="#">Bulk Order & Booking Events</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Terms & Conditions</h4>
+            <ul>
+                <li><a href="#">FAQ’s</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Delivery & Return Policies</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Contact Us</h4>
+            <ul>
+                <li>For Sale: Stradaluxe@co.in</li>
+                <li>Call: +91 1234567890</li>
+                <li>For Complaints: 1800 2421 2421</li>
+                <li>Chat Time: Our Team is Available From Monday to Saturday from 9.00AM to 8.00PM</li>
+                <li>For Complaints: Stradaluxecc.com</li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Download App</h4>
+            <div class="app-buttons">
+                <img src="Images/footer.png">
+                </div>
+        </div>
+
+        <div class="footer-column">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        Copyright © 2025 All Rights Reserved.
+    </div>
+</footer>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const carsMenu = document.getElementById("carsMenu");
+  const dropdown = carsMenu.parentElement;
+
+  const navLinks = document.getElementById("navLinks");
+
+  // Restore open state across pages
+  if (sessionStorage.getItem("carsMenuOpen") === "true") {
+    dropdown.classList.add("open");
+  }
+
+  // Toggle dropdown
+  carsMenu.addEventListener("click", function (e) {
+    e.preventDefault();
+    dropdown.classList.toggle("open");
+    sessionStorage.setItem("carsMenuOpen", dropdown.classList.contains("open"));
+  });
+
+  // Close when clicking outside
+  document.addEventListener("click", function (e) {
+    if (!dropdown.contains(e.target) && e.target !== carsMenu) {
+      dropdown.classList.remove("open");
+      sessionStorage.setItem("carsMenuOpen", false);
+    }
+  });
+
+  // Toggle hamburger menu
+  hamburger.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
